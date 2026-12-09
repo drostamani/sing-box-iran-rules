@@ -1,0 +1,17 @@
+dist/
+tmp/
+compiled-models/
+*.srs
+!rule-set-geosite/*.srs
+*.srs.sha256
+iran-all-*.json
+ads-merged-*.json
+report.txt
+SHA256SUMS
+sing-box
+*.tgz
+*.tar.gz
+.DS_Store
+
+# Zero-Loss Antigravity Local Knowledge Base
+.antigravity/
